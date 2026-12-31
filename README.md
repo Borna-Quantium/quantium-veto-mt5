@@ -65,7 +65,7 @@ Dual-theme `CCanvas` console with zero drop shadows, zero dashed borders, adapti
 </p>
 
 <p align="center">
-  <sub>Captured on a live $5,000 ECN Demo account (`XAUUSD_o`). Note: `veto-chart-lines.png` and `veto-dark-trade.png` show `LOT N/A` / `0.00 LOT` because risk was set to `0.05%` (`$2.50`) with an `814-906 pt` stop (below the broker's `0.01` minimum lot) — proving floor-only over-risk rejection in real time.</sub>
+  <sub>Captured on a live $5,000 ECN Demo account (<code>XAUUSD_o</code>). Note: <code>veto-chart-lines.png</code> and <code>veto-dark-trade.png</code> show <code>LOT N/A</code> / <code>0.00 LOT</code> because risk was set to <code>0.05%</code> (<code>$2.50</code>) with an <code>814-906 pt</code> stop (below the broker's <code>0.01</code> minimum lot) — proving floor-only over-risk rejection in real time.</sub>
 </p>
 
 **Collapsed Floating Badge (`64x64` scaled orange circle with pure-white Fox-Q logo & live status dot):**
@@ -105,6 +105,10 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full module dependenc
 - **Embedded Assets:** `docs/images/Quantium_logo69.png` is compiled reproducibly via [`tools/build_logo_assets.py`](tools/build_logo_assets.py) into optical-centered 32-bit BGRA BMPs embedded directly inside the `.ex5` via `#resource`.
 
 ## Quick Installation
+
+- **Pre-compiled binaries (fastest):** Download `QUANTIUM_VETO.ex5` and `QUANTIUM_VETO_SelfTest.ex5` directly from [Release v3.0.0](https://github.com/Borna-Quantium/quantium-veto-mt5/releases/tag/v3.0.0), then drop them into `MQL5/Experts/` and `MQL5/Scripts/`.
+
+**Or build from source:**
 
 1. Copy `MQL5/Experts/QUANTIUM_VETO.mq5`, `MQL5/Include/QuantiumVeto/*` (including `Assets/*.bmp`), and `MQL5/Scripts/QUANTIUM_VETO_SelfTest.mq5` into your MT5 Data Folder (`File -> Open Data Folder -> MQL5/`).
 2. Compile in MetaEditor (`F7`) — requires only standard `<Canvas\Canvas.mqh>` included with MT5 (`0 errors, 0 warnings`).
